@@ -49,7 +49,7 @@ yamllint --version
 - `charly.yml` — the `dev-tools:` candy entity (the package + per-distro arms,
   the `bat`→`batcat` symlink `run:` step, the `check:`/`agent-check:`
   assertions) and the embedded `dev-tools-skill:` skill entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
